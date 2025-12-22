@@ -146,7 +146,7 @@ README.md
 # Dependencies
 node_modules/
 npm-debug.log*
-
+node_modules/cross-spawn/*
 
 # Runtime data
 pids
