@@ -79,7 +79,7 @@ const server = http.createServer((req, res) => {
 <!DOCTYPE html>
 <html>
 <head>
-  <title>DevOps Lab 2025</title>
+  <title>Full Stack DevOps Lab 2026</title>
   <style>
     body { font-family: Arial, sans-serif; max-width: 800px; margin: 50px auto; padding: 20px; }
     .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px; }
@@ -88,7 +88,7 @@ const server = http.createServer((req, res) => {
 </head>
 <body>
   <div class="header">
-    <h1>DevOps Lab 2025</h1>
+    <h1>Full Stack DevOps Lab 2026</h1>
     <p>Modern Node.js application with CI/CD pipeline</p>
   </div>
   <h2>Available Endpoints:</h2>
